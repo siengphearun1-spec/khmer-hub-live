@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khmer Hub - បណ្តាញចែករំលែកចំណេះដឹង</title>
+    <meta name="google-adsense-account" content="ca-pub-8581263232826104">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8581263232826104" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      window.global = window;
+      window.process = { env: {} };
+      window.onerror = function(msg, url, lineNo, columnNo, error) {
+        document.body.innerHTML = '<div style="color: red; font-size: 20px; padding: 20px;">Error: ' + msg + '<br/>Line: ' + lineNo + '<br/>Stack: ' + (error && error.stack) + '</div>';
+        return false;
+      };
+      window.addEventListener('unhandledrejection', function(event) {
+        document.body.innerHTML = '<div style="color: red; font-size: 20px; padding: 20px;">Unhandled Promise Rejection: ' + event.reason + '</div>';
+      });
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
